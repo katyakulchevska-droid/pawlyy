@@ -1,0 +1,1005 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- ЗМІНІТЬ title і description на реальну назву бренду й ключове слово перед деплоєм -->
+<title>PAWLY — дизайнерські товари для тварин з характером</title>
+<meta name="description" content="PAWLY — годівниці, GPS-трекери, іграшки, лежанки та догляд для тварин. Безпечні матеріали, швидка доставка, оплата частинами.">
+
+<!-- Open Graph (превью в Telegram, Facebook, Instagram тощо) -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="PAWLY — дизайнерські товари для тварин з характером">
+<meta property="og:description" content="Годівниці, GPS-трекери, іграшки, лежанки та догляд для тварин. Безпечні матеріали, швидка доставка, оплата частинами.">
+<!-- og-image.jpg (1200×630) згенеровано і додано до комплекту файлів — завантаж його в корінь сайту поруч з index.html. Якщо реальний домен інший за pawly.pet, онови og:url і og:image нижче -->
+<meta property="og:image" content="https://pawly.pet/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://pawly.pet/">
+
+<!-- Twitter/X картка превью -->
+<meta name="twitter:card" content="summary_large_image">
+
+<!-- favicon.ico і apple-touch-icon.png згенеровано і додано до комплекту файлів — завантаж їх у корінь сайту поруч з index.html -->
+<link rel="icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@600;700;800;900&family=Pattaya&display=swap" rel="stylesheet">
+
+<!-- GA4: вставити тег тут -->
+<!-- Meta Pixel: вставити тут -->
+
+<style>
+  :root{
+    --cream:#FFF6E9;
+    --cream-2:#FFEFDB;
+    --ink:#1C1B19;
+    --coral:#FF5A36;
+    --coral-dark:#E8461F;
+    --teal:#0E4749;
+    --teal-2:#123F41;
+    --yellow:#FFC94A;
+    --pink:#FF8FAE;
+    --lilac:#C9B6FF;
+    --white:#FFFFFF;
+    --sky:#AEE1EE;
+    --sage:#B7C97C;
+    --shadow: 8px 8px 0 rgba(28,27,25,0.9);
+    --shadow-sm: 4px 4px 0 rgba(28,27,25,0.85);
+    --shadow-hover: 9px 9px 0 rgba(28,27,25,0.9);
+    /* курсор у вигляді лапки — використовується скрізь замість стрілки/пальця */
+    --cursor-paw: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 40 40'%3E%3Cg fill='%23FF5A36' stroke='%231C1B19' stroke-width='2'%3E%3Cellipse cx='20' cy='26' rx='10' ry='8'/%3E%3Ccircle cx='8' cy='14' r='4.2'/%3E%3Ccircle cx='18' cy='8' r='4.6'/%3E%3Ccircle cx='28' cy='10' r='4.2'/%3E%3Ccircle cx='34' cy='19' r='3.8'/%3E%3C/g%3E%3C/svg%3E") 16 16, auto;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Nunito', sans-serif;
+    font-weight:700;
+    background:var(--cream);
+    color:var(--ink);
+    -webkit-font-smoothing:antialiased;
+    cursor:var(--cursor-paw);
+  }
+  h1,h2,h3,.display{
+    font-family:'Baloo 2', sans-serif;
+    font-weight:800;
+    line-height:1.05;
+    letter-spacing:-0.01em;
+    -webkit-text-stroke:0.6px currentColor;
+  }
+  p{font-weight:700;}
+  img{display:block; max-width:100%;}
+  .wrap{max-width:1180px; margin:0 auto; padding:0 32px;}
+
+  /* ===== BACKGROUND PATTERNS ===== */
+  .pat-dots{
+    background-image: radial-gradient(rgba(28,27,25,0.09) 1.6px, transparent 1.6px);
+    background-size: 20px 20px;
+  }
+  .pat-dots-light{
+    background-image: radial-gradient(rgba(255,255,255,0.16) 1.6px, transparent 1.6px);
+    background-size: 20px 20px;
+  }
+  .pat-squiggle-light{
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='46' viewBox='0 0 90 46'%3E%3Cpath d='M0 23 Q11 6 22 23 T44 23 T66 23 T88 23' stroke='%23FFFFFF' stroke-opacity='0.16' stroke-width='3.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+    background-size:90px 46px;
+  }
+  .pat-paws-light{
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72' viewBox='0 0 72 72'%3E%3Cg fill='%23FFFFFF' fill-opacity='0.16'%3E%3Cellipse cx='20' cy='42' rx='9' ry='7'/%3E%3Ccircle cx='10' cy='28' r='3.6'/%3E%3Ccircle cx='19' cy='22' r='3.9'/%3E%3Ccircle cx='28' cy='25' r='3.6'/%3E%3Ccircle cx='33' cy='33' r='3.2'/%3E%3C/g%3E%3C/svg%3E");
+    background-size:72px 72px;
+  }
+  .pat-paws-faint{
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72' viewBox='0 0 72 72'%3E%3Cg fill='%23FFFFFF' fill-opacity='0.05'%3E%3Cellipse cx='20' cy='42' rx='9' ry='7'/%3E%3Ccircle cx='10' cy='28' r='3.6'/%3E%3Ccircle cx='19' cy='22' r='3.9'/%3E%3Ccircle cx='28' cy='25' r='3.6'/%3E%3Ccircle cx='33' cy='33' r='3.2'/%3E%3C/g%3E%3C/svg%3E");
+    background-size:72px 72px;
+  }
+  .note-strip{
+    background:var(--ink); color:var(--cream); text-align:center;
+    font-size:12px; padding:8px 16px; letter-spacing:.03em; font-weight:700;
+  }
+  .btn{
+    display:inline-flex; align-items:center; gap:8px;
+    font-family:'Nunito',sans-serif; font-weight:900; font-size:15px;
+    padding:14px 28px; border-radius:999px; border:3px solid var(--ink);
+    text-decoration:none; color:var(--ink); cursor:var(--cursor-paw);
+    box-shadow: var(--shadow-sm); transition:transform .15s ease, box-shadow .15s ease, background .15s ease;
+  }
+  .btn:hover{transform:translate(-3px,-3px); box-shadow:var(--shadow-hover);}
+  .btn-solid{background:var(--yellow);}
+  .btn-solid:hover{background:#FFD976;}
+  .btn-outline{background:transparent; color:var(--white); border-color:var(--white);}
+  .btn-outline:hover{background:var(--white); color:var(--coral);}
+  .btn-ink{background:var(--ink); color:var(--cream); border-color:var(--ink);}
+  .btn-ink:hover{background:#332F2A;}
+  .tag{
+    display:inline-block; font-size:12px; font-weight:900; letter-spacing:.04em;
+    text-transform:uppercase; background:var(--ink); color:var(--cream);
+    padding:6px 14px; border-radius:999px;
+  }
+  .eyebrow{
+    display:inline-block;
+    font-size:13px; font-weight:900; letter-spacing:.08em; text-transform:uppercase;
+    color:var(--coral-dark); margin-bottom:10px;
+  }
+
+  /* ===== HEADER ===== */
+  header{
+    position:sticky; top:0; z-index:60;
+    background:var(--cream); border-bottom:3px solid var(--ink);
+  }
+  .nav{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:16px 32px; max-width:1180px; margin:0 auto;
+  }
+  .logo{
+    font-family:'Baloo 2',sans-serif; font-weight:800; font-size:28px;
+    color:var(--coral); letter-spacing:-0.02em; display:flex; align-items:center; gap:9px;
+    transition:transform .15s ease;
+  }
+  .logo:hover{transform:scale(1.04) rotate(-1deg);}
+  .logo .dot{width:10px;height:10px;background:var(--coral);border-radius:50%; transition:transform .2s ease;}
+  .logo:hover .dot{transform:scale(1.7);}
+  .nav-links{display:flex; gap:30px; font-weight:800; font-size:14px;}
+  .nav-links a{color:var(--ink); text-decoration:none; position:relative; padding-bottom:4px;}
+  .nav-links a::after{
+    content:""; position:absolute; left:0; bottom:0; width:0; height:2px; background:var(--coral);
+    transition:width .2s ease;
+  }
+  .nav-links a:hover{color:var(--coral-dark);}
+  .nav-links a:hover::after{width:100%;}
+  .nav-actions{display:flex; align-items:center; gap:16px;}
+  .icon-btn{
+    width:38px;height:38px;border-radius:50%; border:2px solid var(--ink);
+    display:flex; align-items:center; justify-content:center; font-size:16px; cursor:var(--cursor-paw);
+    transition:background .15s ease, transform .15s ease;
+    color:inherit; text-decoration:none; background:transparent;
+  }
+  .icon-btn:hover{background:var(--yellow); transform:translateY(-2px);}
+  .nav-toggle{display:none; font-size:18px;}
+
+  /* ===== HERO → CATALOG transition ===== */
+  /* JS updates transform/opacity on scroll — see script at the bottom */
+  #hero-section{
+    transform-origin:center top;
+    will-change:transform, opacity;
+  }
+
+  /* ===== HERO v2 — рівно навпіл: відео / помаранчева половина ===== */
+  .hero-v2{
+    position:relative; overflow:hidden;
+    border-bottom:3px solid var(--ink);
+    background:var(--cream);
+    padding:0;
+  }
+  .hero-grid{
+    display:grid; grid-template-columns:1fr 1fr; align-items:stretch;
+  }
+  .hero-text{position:relative; max-width:520px;}
+  .hero-text > *{animation:heroTextIn .8s cubic-bezier(.22,.7,.2,1) both;}
+  .hero-text .hero-headline{animation-delay:.85s;}
+  .hero-text .hero-sub{animation-delay:1.05s;}
+  .hero-text .hero-actions{animation-delay:1.25s;}
+  @keyframes heroTextIn{
+    from{opacity:0; transform:translateY(26px);}
+    to{opacity:1; transform:translateY(0);}
+  }
+  .hero-headline{
+    font-family:'Pattaya', cursive; font-weight:400;
+    font-size:50px; line-height:1.25; color:var(--white);
+    margin-bottom:20px;
+  }
+  .hero-headline .hl-line{display:block; white-space:nowrap;}
+  .hl-cursor{
+    display:inline-block; margin-left:2px; color:var(--white);
+    animation:cursorBlink .9s steps(1) infinite;
+  }
+  @keyframes cursorBlink{
+    0%,49%{opacity:1;}
+    50%,100%{opacity:0;}
+  }
+  .hero-sub{font-size:16px; color:#FFE9E0; font-weight:700; max-width:400px; margin-bottom:26px;}
+  .hero-actions{display:flex; gap:16px; flex-wrap:wrap;}
+  .btn-paw{width:16px; height:16px; display:inline-flex; flex-shrink:0;}
+  .btn-paw svg{width:100%; height:100%; display:block;}
+
+  /* ---- ліва половина: відео пса ---- */
+  .hero-media{
+    position:relative; height:672px; overflow:hidden;
+    border-right:3px solid var(--ink);
+    background:var(--ink);
+    animation:heroMediaIn .95s cubic-bezier(.16,1,.3,1) both;
+  }
+  .hero-media video{width:100%; height:100%; object-fit:cover;}
+  /* рівно від нижньої лінії блоку (повністю поза кадром) до фінальної позиції */
+  @keyframes heroMediaIn{
+    from{transform:translateY(100%);}
+    to{transform:translateY(0);}
+  }
+
+  /* ---- права половина: суцільний помаранчевий, білий текст ---- */
+  .hero-text-panel{
+    position:relative;
+    background:var(--coral);
+    display:flex; align-items:center;
+    padding:60px 56px;
+    animation:heroPanelIn .95s cubic-bezier(.16,1,.3,1) both;
+  }
+  /* рівно від верхньої лінії блоку (повністю поза кадром) до фінальної позиції */
+  @keyframes heroPanelIn{
+    from{transform:translateY(-100%);}
+    to{transform:translateY(0);}
+  }
+  @media (prefers-reduced-motion: reduce){
+    .hero-media, .hero-text-panel, .hero-text > *, .marquee{animation:none !important; opacity:1 !important; transform:none !important;}
+  }
+  /* ---- ambient scattering paws (used in CTA section) ---- */
+  .dissolve-paws{position:absolute; inset:0; pointer-events:none;}
+  .dissolve-paws .paw-ico{
+    position:absolute; width:22px; height:22px; opacity:0; transform:scale(.3);
+    animation:pawAppear 7s ease-in-out infinite;
+  }
+  .dissolve-paws .paw-ico svg{width:100%; height:100%; display:block;}
+  @keyframes pawAppear{
+    0%,28%{opacity:0; transform:scale(.3) rotate(var(--pr,0deg));}
+    45%,68%{opacity:1; transform:scale(1) rotate(var(--pr,0deg));}
+    86%,100%{opacity:0; transform:scale(.3) rotate(var(--pr,0deg));}
+  }
+  .marquee{
+    background:var(--ink); color:var(--cream); overflow:hidden; white-space:nowrap;
+    border-top:3px solid var(--ink); border-bottom:3px solid var(--ink);
+    opacity:0; transform:translateY(18px);
+    animation:marqueeIn .6s cubic-bezier(.22,.7,.2,1) both;
+    animation-delay:1.5s;
+  }
+  @keyframes marqueeIn{
+    from{opacity:0; transform:translateY(18px);}
+    to{opacity:1; transform:translateY(0);}
+  }
+  .marquee-track{
+    display:inline-flex; align-items:center; gap:24px; padding:12px 0; animation:scroll 66s linear infinite;
+    font-family:'Baloo 2',sans-serif; font-weight:700; font-size:14px; letter-spacing:.03em; text-transform:uppercase;
+  }
+  .marquee-track span{display:flex; align-items:center; gap:12px;}
+  .marquee-track .mq-star{
+    color:var(--coral); font-size:18px; gap:0;
+  }
+  /* трек дублює набір пунктів 3 рази в кожній половині (6 разів усього),
+     щоб на надширoких моніторах під час прокрутки не було порожнього місця */
+  @keyframes scroll{ from{transform:translateX(0);} to{transform:translateX(-50%);} }
+
+  /* ===== SECTION generic ===== */
+  section{padding:80px 0;}
+  .section-head{text-align:center; max-width:820px; margin:0 auto 46px; display:flex; flex-direction:column; align-items:center;}
+  .section-head h2{font-size:40px; white-space:nowrap;}
+  .section-head p{margin-top:12px; font-size:16px; color:#4a4844; font-weight:700;}
+
+  /* ===== CATEGORIES ===== */
+  .cat-grid{
+    display:grid; grid-template-columns:repeat(3,1fr); grid-auto-rows:280px; grid-auto-flow:dense;
+    gap:20px;
+  }
+  .cat-card{
+    position:relative;
+    border-radius:26px; border:3px solid var(--ink); padding:20px 18px 16px;
+    box-shadow:var(--shadow-sm); text-align:center;
+    display:flex; flex-direction:column; gap:12px; align-items:center;
+    transition:transform .18s ease, box-shadow .18s ease; cursor:var(--cursor-paw);
+    text-decoration:none; color:inherit;
+  }
+  .cat-card:hover{transform:translate(-4px,-6px); box-shadow:var(--shadow-hover);}
+  .cat-card .thumb{
+    width:100%; flex:1; min-height:0; border-radius:18px; overflow:hidden; border:2px solid var(--ink);
+  }
+  .cat-card .thumb img{width:100%; height:100%; object-fit:cover; transition:transform .35s ease;}
+  .cat-card:hover .thumb img{transform:scale(1.09);}
+  .cat-card h3{font-size:16px; flex-shrink:0;}
+  .cat-card.big{grid-column:span 2; grid-row:span 2;}
+  .cat-card.big h3{font-size:22px;}
+  .cat-card.wide{grid-column:span 2;}
+  .cat-card .star-badge{
+    position:absolute; top:14px; right:14px; width:38px; height:38px; color:var(--coral);
+    transform:rotate(8deg);
+  }
+  .cat-card .gift-tag{
+    position:absolute; top:14px; right:14px; font-size:11px; padding:5px 11px; z-index:1;
+  }
+  /* картки каталогу падають зверху по черзі 1→6, з інтервалом .5с (картка
+     "Подарунки" — остання) — приземлення з легким пружним відскоком */
+  .cat-card.reveal-pop{
+    opacity:0; transform:translateY(-130px) scale(.6) rotate(-6deg);
+    transition:opacity .5s cubic-bezier(.2,.9,.25,1.55), transform .6s cubic-bezier(.2,.9,.25,1.55);
+    transition-delay:var(--d,0s);
+  }
+  .cat-card.reveal-pop.is-visible{opacity:1; transform:translateY(0) scale(1) rotate(0deg);}
+  .c1{background:var(--yellow);}
+  .c2{background:var(--pink);}
+  .c3{background:var(--lilac);}
+  .c4{background:var(--cream-2);}
+  .c5{background:#9FE3D8;}
+  #gifts{scroll-margin-top:100px;}
+
+  /* ===== BRAND STORY ===== */
+  .story{background:var(--teal); border-top:3px solid var(--ink); border-bottom:3px solid var(--ink); color:var(--cream);}
+  .story .wrap{display:grid; grid-template-columns:0.9fr 1.1fr; gap:56px; align-items:center;}
+  .story-photo{
+    border-radius:30px; overflow:hidden; border:4px solid var(--cream); box-shadow:8px 8px 0 rgba(0,0,0,.35);
+    aspect-ratio:4/5; transition:transform .2s ease;
+  }
+  .story-photo:hover{transform:translateY(-6px);}
+  .story-photo img, .story-photo video{width:100%;height:100%;object-fit:cover;}
+  .story h2{color:var(--white); font-size:36px; margin-bottom:18px; -webkit-text-stroke:0.8px var(--white);}
+  .story p{font-size:16px; line-height:1.7; color:#D8E8E6; font-weight:700; margin-bottom:14px; max-width:520px;}
+  .stat-row{display:flex; gap:36px; margin-top:26px;}
+  .stat b{font-family:'Baloo 2',sans-serif; font-size:30px; color:var(--yellow); display:block;}
+  .stat span{font-size:13px; color:#B9D2CF; font-weight:700;}
+
+  /* ===== REVIEWS — велика стрічка, що плавно й зациклено їде вліво ===== */
+  .rev-marquee{
+    overflow:hidden; width:100vw; position:relative; left:50%; margin-left:-50vw;
+    padding:8px 0 4px; -webkit-mask-image:linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent);
+    mask-image:linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent);
+  }
+  .rev-track{
+    display:flex; gap:24px; width:max-content;
+    animation:revScroll 38s linear infinite;
+  }
+  .rev-track:hover{animation-play-state:paused;}
+  @keyframes revScroll{ from{transform:translateX(0);} to{transform:translateX(-50%);} }
+  .rev-card{
+    flex:0 0 auto; width:420px;
+    background:var(--white); border:3px solid var(--ink); border-radius:24px;
+    padding:30px 30px 26px; box-shadow:var(--shadow-sm);
+    display:flex; flex-direction:column; gap:16px; cursor:var(--cursor-paw); position:relative; overflow:hidden;
+    border-top:7px solid var(--accent, var(--yellow));
+  }
+  .rev-card::after{
+    content:"\201C"; position:absolute; top:-22px; right:18px;
+    font-family:'Baloo 2',sans-serif; font-weight:800; font-size:110px; line-height:1;
+    color:var(--accent, var(--yellow)); opacity:.28; pointer-events:none;
+  }
+  .rev-stars{font-size:16px; letter-spacing:3px; color:#F5A623; position:relative; z-index:1;}
+  .rev-text{font-size:16px; font-weight:800; line-height:1.6; color:#2c2a28; position:relative; z-index:1;}
+  .rev-who{display:flex; align-items:center; gap:12px; margin-top:auto; padding-top:14px; border-top:2px dashed rgba(28,27,25,.15); position:relative; z-index:1;}
+  .rev-who img{width:52px;height:52px;border-radius:50%; border:2px solid var(--ink); object-fit:cover;}
+  .rev-who .pet-thumb{width:36px;height:36px;border-radius:50%;border:2px solid var(--ink); object-fit:cover; margin-left:-20px;}
+  .rev-who-name{font-size:14px; font-weight:900; line-height:1.3;}
+  .rev-who-name small{display:block; font-size:12px; font-weight:700; color:#8a8680;}
+
+  /* ===== FAQ ===== */
+  .faq{background:var(--cream-2);}
+  .faq-list{max-width:760px; margin:0 auto; display:flex; flex-direction:column; gap:14px;}
+  .faq-item{
+    background:var(--white); border:3px solid var(--ink); border-radius:18px; padding:18px 24px;
+    display:flex; justify-content:space-between; align-items:center; font-weight:800; font-size:15px;
+    box-shadow:var(--shadow-sm); cursor:var(--cursor-paw); transition:transform .15s ease, box-shadow .15s ease, background .15s ease;
+  }
+  .faq-item:hover{transform:translate(-3px,-3px); box-shadow:var(--shadow-hover); background:var(--yellow);}
+  .faq-item .plus{
+    width:28px;height:28px;border-radius:50%; background:var(--yellow); border:2px solid var(--ink);
+    display:flex; align-items:center; justify-content:center; font-size:16px; flex-shrink:0; font-weight:900;
+    transition:transform .25s ease, background .15s ease;
+  }
+  .faq-item:hover .plus{transform:rotate(135deg); background:var(--white);}
+
+  /* ===== FOOTER ===== */
+  footer{background:var(--ink); color:var(--cream); border-top:3px solid var(--ink); padding-top:70px;}
+  .foot-top{display:grid; grid-template-columns:1.3fr 1fr 1fr 1.2fr; gap:40px; padding-bottom:50px; border-bottom:1px solid #3a3835;}
+  .foot-top h4{font-size:13px; text-transform:uppercase; letter-spacing:.06em; color:#B9B6AF; margin-bottom:16px; font-weight:900;}
+  .foot-top a{display:block; color:var(--cream); text-decoration:none; font-size:14px; margin-bottom:10px; font-weight:700; transition:color .15s ease, transform .15s ease; width:fit-content;}
+  .foot-top a:hover{color:var(--coral); transform:translateX(3px);}
+  .subscribe-box{display:flex; gap:0; margin-top:14px; border:2px solid var(--cream); border-radius:999px; overflow:hidden; max-width:320px;}
+  .subscribe-box input{flex:1; background:transparent; border:none; padding:12px 16px; color:var(--cream); font-family:'Nunito',sans-serif; font-size:13px; outline:none; font-weight:700;}
+  .subscribe-box button{background:var(--yellow); border:none; padding:0 20px; font-weight:900; cursor:var(--cursor-paw); color:var(--ink); transition:background .15s ease;}
+  .subscribe-box button:hover{background:#FFD976;}
+  .foot-bottom{display:flex; justify-content:space-between; align-items:center; padding:24px 0; font-size:12px; color:#B9B6AF; font-weight:700;}
+  .foot-wordmark{
+    font-family:'Baloo 2',sans-serif; font-weight:800; font-size:140px; text-align:center;
+    color:var(--coral); line-height:1; letter-spacing:-.02em; padding:20px 0 10px; user-select:none;
+    display:flex; align-items:center; justify-content:center; gap:16px;
+  }
+  /* ===== CTA (before footer) ===== */
+  .cta{background:var(--coral); border-top:3px solid var(--ink); border-bottom:3px solid var(--ink); text-align:center; position:relative; overflow:hidden;}
+  .cta h2{color:var(--white); font-size:40px; margin-bottom:14px; -webkit-text-stroke:0.8px var(--white); position:relative; z-index:2;}
+  .cta p{color:#FFE9E0; font-size:17px; font-weight:700; max-width:480px; margin:0 auto 30px; position:relative; z-index:2;}
+  .cta .btn{position:relative; z-index:2;}
+  .cta .dissolve-paws{position:absolute; inset:0; z-index:1;}
+  .cta .dissolve-paws .paw-ico{width:34px; height:34px;}
+
+  /* ===== FOOTER contacts ===== */
+  .foot-top a.contact-link{display:flex; align-items:center; gap:8px;}
+  .foot-address{color:var(--cream); font-size:14px; font-weight:700; margin:0 0 14px; opacity:.85; display:flex; align-items:center; gap:8px;}
+  .social-row{display:flex; gap:16px; margin-top:6px;}
+  .social-ico{
+    width:24px; height:24px; color:var(--cream);
+    display:flex; align-items:center; justify-content:center;
+    text-decoration:none; transition:color .15s ease, transform .15s ease;
+  }
+  .social-ico svg{width:22px; height:22px;}
+  .social-ico:hover{color:var(--yellow); transform:translateY(-3px);}
+
+  .credit-note{
+    text-align:center; font-size:11px; color:#8a8680; font-weight:600; padding:14px 0 30px; max-width:900px; margin:0 auto;
+  }
+
+  /* ===== SCROLL REVEAL ===== */
+  .reveal{
+    opacity:0; transform:translateY(20px);
+    transition:opacity .7s ease, transform .7s ease;
+    transition-delay:var(--d,0s);
+  }
+  .reveal.is-visible{opacity:1; transform:translateY(0);}
+  .reveal-left{
+    opacity:0; transform:translateX(-50px);
+    transition:opacity .7s cubic-bezier(.22,.7,.2,1), transform .7s cubic-bezier(.22,.7,.2,1);
+    transition-delay:var(--d,0s);
+  }
+  .reveal-left.is-visible{opacity:1; transform:translateX(0);}
+  .reveal-right{
+    opacity:0; transform:translateX(50px);
+    transition:opacity .7s cubic-bezier(.22,.7,.2,1), transform .7s cubic-bezier(.22,.7,.2,1);
+    transition-delay:var(--d,0s);
+  }
+  .reveal-right.is-visible{opacity:1; transform:translateX(0);}
+  .reveal-scale{
+    opacity:0; transform:scale(.85) rotate(-3deg);
+    transition:opacity .6s cubic-bezier(.22,.7,.2,1), transform .6s cubic-bezier(.22,.7,.2,1);
+    transition-delay:var(--d,0s);
+  }
+  .reveal-scale.is-visible{opacity:1; transform:scale(1) rotate(0deg);}
+  .reveal-pop{
+    opacity:0; transform:translateY(24px) scale(.9);
+    transition:opacity .55s cubic-bezier(.34,1.56,.64,1), transform .55s cubic-bezier(.34,1.56,.64,1);
+    transition-delay:var(--d,0s);
+  }
+  .reveal-pop.is-visible{opacity:1; transform:translateY(0) scale(1);}
+
+  /* ===== блок «Каталог»: спершу дуже плавно падає зверху заголовок,
+     і лише після того, як він повністю приземлився, JS запускає
+     послідовне падіння карток (--d на картках рахується від цього моменту) ===== */
+  .reveal-drop{
+    opacity:0; transform:translateY(20px);
+    transition:opacity .7s ease, transform .7s ease;
+  }
+  .reveal-drop.is-visible{opacity:1; transform:translateY(0);}
+
+  @media (max-width:900px){
+    .nav{padding:14px 20px;}
+    .nav-links{
+      position:absolute; top:100%; left:0; right:0; z-index:59;
+      flex-direction:column; gap:0; background:var(--cream);
+      border-bottom:3px solid var(--ink); max-height:0; overflow:hidden;
+      transition:max-height .3s ease;
+    }
+    .nav-links.is-open{max-height:320px;}
+    .nav-links a{width:100%; padding:14px 20px; border-bottom:1px solid rgba(28,27,25,.1); box-sizing:border-box;}
+    .nav-links a::after{display:none;}
+    .nav-toggle{display:flex;}
+    .hero-grid{grid-template-columns:1fr;}
+    .hero-media{height:340px; border-right:none; border-bottom:3px solid var(--ink);}
+    .hero-text-panel{padding:44px 24px 40px;}
+    .hero-headline{font-size:30px;}
+    .hero-headline .hl-line{white-space:normal;}
+    .dissolve-paws .paw-ico{width:14px; height:14px;}
+    .section-head h2{white-space:normal; font-size:30px;}
+    .cat-grid{grid-template-columns:repeat(2,1fr); grid-auto-rows:200px;}
+    .cat-card.big h3{font-size:17px;}
+    .cat-grid > .cat-card:last-child{grid-column:span 2;}
+    .rev-card{width:300px; padding:24px 22px 20px;}
+    .rev-text{font-size:14px;}
+    .story .wrap{grid-template-columns:1fr;}
+    .foot-top{grid-template-columns:1fr 1fr;}
+    .foot-wordmark{font-size:70px;}
+  }
+
+  @media (max-width:560px){
+    .wrap{padding:0 20px;}
+    section{padding:56px 0;}
+    .hero-sub{font-size:14px;}
+    .hero-actions{flex-direction:column; align-items:stretch;}
+    .hero-actions .btn{justify-content:center;}
+    .cat-grid{grid-template-columns:1fr; grid-auto-rows:auto; gap:16px;}
+    .cat-card.big{grid-column:span 1; grid-row:span 1;}
+    .cat-grid > .cat-card:last-child{grid-column:span 1;}
+    .cat-card .thumb{aspect-ratio:4/3; flex:none; min-height:0;}
+    .cat-card.big .thumb{aspect-ratio:16/10;}
+    .foot-top{grid-template-columns:1fr; gap:32px;}
+    .foot-wordmark{font-size:44px;}
+    .story-photo{aspect-ratio:4/3;}
+  }
+</style>
+</head>
+<body>
+
+<div class="note-strip">КОНЦЕПТ-МАКЕТ ДЛЯ ПОРТФОЛІО · назва бренду й тексти — плейсхолдери (фото: Unsplash, Pexels)</div>
+
+<header>
+  <div class="nav">
+    <div class="logo"><span class="dot"></span>PAWLY</div>
+    <div class="nav-links" id="navLinks">
+      <a href="#categories">Каталог</a>
+      <a href="#story">Про нас</a>
+      <a href="#reviews">Відгуки</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <div class="nav-actions">
+      <a class="icon-btn" href="#categories" aria-label="Перейти до каталогу">⌕</a>
+      <a class="icon-btn" href="#gifts" aria-label="Перейти до подарунків">🛒</a>
+      <button class="icon-btn nav-toggle" id="navToggle" type="button" aria-label="Відкрити меню" aria-expanded="false" aria-controls="navLinks">☰</button>
+    </div>
+  </div>
+</header>
+
+<section id="hero-section" class="hero-v2">
+  <div class="hero-grid">
+    <div class="hero-media">
+      <video autoplay muted loop playsinline preload="auto" aria-hidden="true">
+        <source src="https://res.cloudinary.com/t0nmrfuy/video/upload/v1786906795/video_for_website.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="hero-text-panel">
+      <div class="hero-text">
+        <h1 class="hero-headline" id="heroHeadline" data-line1="Розумні речі для тварин" data-line2="з характером">
+          <span class="hl-line" id="hlLine1">Розумні речі для тварин</span>
+          <span class="hl-line" id="hlLine2">з характером</span>
+        </h1>
+        <p class="hero-sub">Годівниці, трекери та іграшки, які виглядають так само круто, як почуваються ваші улюбленці.</p>
+        <div class="hero-actions">
+          <a class="btn btn-solid" href="#categories">Переглянути каталог <span class="btn-paw"><svg viewBox="0 0 40 40" fill="currentColor"><ellipse cx="20" cy="26" rx="10" ry="8"/><circle cx="8" cy="14" r="4.2"/><circle cx="18" cy="8" r="4.6"/><circle cx="28" cy="10" r="4.2"/><circle cx="34" cy="19" r="3.8"/></svg></span></a>
+          <a class="btn btn-ink" href="#story">Наша історія</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="marquee">
+    <div class="marquee-track">
+      <span>🐾 БЕЗПЕЧНІ МАТЕРІАЛИ</span><span class="mq-star">✦</span><span>🚚 ШВИДКА ДОСТАВКА</span><span class="mq-star">✦</span><span>↩ 30 ДНІВ НА ПОВЕРНЕННЯ</span><span class="mq-star">✦</span><span>💳 ОПЛАТА ЧАСТИНАМИ</span><span class="mq-star">✦</span>
+      <span>🐾 БЕЗПЕЧНІ МАТЕРІАЛИ</span><span class="mq-star">✦</span><span>🚚 ШВИДКА ДОСТАВКА</span><span class="mq-star">✦</span><span>↩ 30 ДНІВ НА ПОВЕРНЕННЯ</span><span class="mq-star">✦</span><span>💳 ОПЛАТА ЧАСТИНАМИ</span><span class="mq-star">✦</span>
+      <span>🐾 БЕЗПЕЧНІ МАТЕРІАЛИ</span><span class="mq-star">✦</span><span>🚚 ШВИДКА ДОСТАВКА</span><span class="mq-star">✦</span><span>↩ 30 ДНІВ НА ПОВЕРНЕННЯ</span><span class="mq-star">✦</span><span>💳 ОПЛАТА ЧАСТИНАМИ</span><span class="mq-star">✦</span>
+      <span>🐾 БЕЗПЕЧНІ МАТЕРІАЛИ</span><span class="mq-star">✦</span><span>🚚 ШВИДКА ДОСТАВКА</span><span class="mq-star">✦</span><span>↩ 30 ДНІВ НА ПОВЕРНЕННЯ</span><span class="mq-star">✦</span><span>💳 ОПЛАТА ЧАСТИНАМИ</span><span class="mq-star">✦</span>
+      <span>🐾 БЕЗПЕЧНІ МАТЕРІАЛИ</span><span class="mq-star">✦</span><span>🚚 ШВИДКА ДОСТАВКА</span><span class="mq-star">✦</span><span>↩ 30 ДНІВ НА ПОВЕРНЕННЯ</span><span class="mq-star">✦</span><span>💳 ОПЛАТА ЧАСТИНАМИ</span><span class="mq-star">✦</span>
+      <span>🐾 БЕЗПЕЧНІ МАТЕРІАЛИ</span><span class="mq-star">✦</span><span>🚚 ШВИДКА ДОСТАВКА</span><span class="mq-star">✦</span><span>↩ 30 ДНІВ НА ПОВЕРНЕННЯ</span><span class="mq-star">✦</span><span>💳 ОПЛАТА ЧАСТИНАМИ</span><span class="mq-star">✦</span>
+    </div>
+  </div>
+</section>
+
+<section id="categories" class="pat-dots">
+  <div class="wrap">
+    <div class="section-head reveal-drop">
+      <span class="eyebrow">Каталог</span>
+      <h2>Обирай за характером улюбленця</h2>
+      <p>П'ять категорій, у кожній — тільки те, що дійсно варте місця у вашому домі.</p>
+    </div>
+    <div class="cat-grid">
+      <div class="cat-card c1 big reveal-pop" style="--d:0s">
+        <svg class="star-badge" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round"><path d="M50 6 L59 40 L94 50 L59 60 L50 94 L41 60 L6 50 L41 40 Z"/></svg>
+        <div class="thumb"><img src="https://res.cloudinary.com/t0nmrfuy/image/upload/v1786919816/2.avif" alt="Годівниці й фонтанчики" width="800" height="600" loading="lazy"></div>
+        <h3>Годівниці й фонтанчики</h3>
+      </div>
+      <div class="cat-card c2 reveal-pop" style="--d:.5s">
+        <div class="thumb"><img src="https://res.cloudinary.com/t0nmrfuy/image/upload/v1786919816/3.avif" alt="GPS-трекери" width="800" height="600" loading="lazy"></div>
+        <h3>GPS-трекери</h3>
+      </div>
+      <div class="cat-card c3 reveal-pop" style="--d:1s">
+        <div class="thumb"><img src="https://res.cloudinary.com/t0nmrfuy/image/upload/v1786919817/4.avif" alt="Іграшки" width="800" height="600" loading="lazy"></div>
+        <h3>Іграшки</h3>
+      </div>
+      <div class="cat-card c4 reveal-pop" style="--d:1.5s">
+        <div class="thumb"><img src="https://res.cloudinary.com/t0nmrfuy/image/upload/v1786919817/5.avif" alt="Лежанки й переноски" width="800" height="600" loading="lazy"></div>
+        <h3>Лежанки й переноски</h3>
+      </div>
+      <div class="cat-card c5 reveal-pop" style="--d:2s">
+        <div class="thumb"><img src="https://res.cloudinary.com/t0nmrfuy/image/upload/v1786919815/1.avif" alt="Догляд і грумінг" width="800" height="600" loading="lazy"></div>
+        <h3>Догляд і грумінг</h3>
+      </div>
+      <div class="cat-card c6 reveal-pop" id="gifts" style="--d:2.5s; background:var(--coral);">
+        <span class="tag gift-tag">-20% на перше</span>
+        <div class="thumb" style="background:rgba(0,0,0,.15); display:flex; align-items:center; justify-content:center;">
+          <span style="font-size:54px; line-height:1;">🎁</span>
+        </div>
+        <h3 style="color:var(--white);">Подарунки для нових клієнтів</h3>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="story" class="story pat-squiggle-light">
+  <div class="wrap">
+    <div class="story-photo reveal-left">
+      <video autoplay muted loop playsinline preload="auto" aria-hidden="true">
+        <source src="https://res.cloudinary.com/t0nmrfuy/video/upload/v1786917914/Brand.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="reveal-right">
+      <span class="eyebrow" style="color:var(--yellow);">Про бренд</span>
+      <h2 class="reveal">Ми не «зоотовари».<br>Ми — стиль життя з характером.</h2>
+      <p>PAWLY почався з простої ідеї: речі для тварин можуть бути такими ж красивими, як інтер'єр вашого дому. Ми відбираємо гаджети й аксесуари, які хочеться показати друзям, а не ховати в кутку.</p>
+      <p>Кожен товар проходить перевірку на безпеку матеріалів і зручність — тому що комфорт улюбленця важливіший за будь-який тренд.</p>
+      <div class="stat-row">
+        <div class="stat"><b>500+</b><span>щасливих улюбленців</span></div>
+        <div class="stat"><b>4.8/5</b><span>середня оцінка</span></div>
+        <div class="stat"><b>2026</b><span>рік заснування</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" class="pat-dots">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Відгуки</span>
+      <h2>4.8 / 5 на основі 340 відгуків</h2>
+    </div>
+  </div>
+  <div class="rev-marquee reveal">
+    <div class="rev-track">
+      <div class="rev-card" style="--accent:var(--yellow);">
+        <div class="rev-stars">★★★★★</div>
+        <div class="rev-text">«Годівниця виглядає як дизайнерська річ, а не як пластик із зоомагазину».</div>
+        <div class="rev-who">
+          <img src="https://images.pexels.com/photos/15485740/pexels-photo-15485740.jpeg?auto=compress&cs=tinysrgb&w=100" alt="Олена, власниця йоркширського тер'єра" width="100" height="100" loading="lazy">
+          <img class="pet-thumb" src="https://images.pexels.com/photos/32476517/pexels-photo-32476517.jpeg?auto=compress&cs=tinysrgb&w=100" alt="Йоркширський тер'єр" width="100" height="100" loading="lazy">
+          <span class="rev-who-name">Олена та Йорк<small>Власники йоркширського тер'єра</small></span>
+        </div>
+      </div>
+      <div class="rev-card" style="--accent:var(--pink);">
+        <div class="rev-stars">★★★★★</div>
+        <div class="rev-text">«GPS-трекер рятував нас двічі за місяць. Застосунок дуже простий».</div>
+        <div class="rev-who">
+          <img src="https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=100" alt="Ігор, власник німецької вівчарки" width="100" height="100" loading="lazy">
+          <img class="pet-thumb" src="https://images.pexels.com/photos/11908217/pexels-photo-11908217.jpeg?auto=compress&cs=tinysrgb&w=100" alt="Німецька вівчарка Рекс" width="100" height="100" loading="lazy">
+          <span class="rev-who-name">Ігор та Рекс<small>Власники німецької вівчарки</small></span>
+        </div>
+      </div>
+      <div class="rev-card" style="--accent:#9FE3D8;">
+        <div class="rev-stars">★★★★☆</div>
+        <div class="rev-text">«Лежанка стала окрасою вітальні. Кіт від неї в захваті!»</div>
+        <div class="rev-who">
+          <img src="https://images.pexels.com/photos/32222185/pexels-photo-32222185.jpeg?auto=compress&cs=tinysrgb&w=100" alt="Марія, власниця британської кішки" width="100" height="100" loading="lazy">
+          <img class="pet-thumb" src="https://images.pexels.com/photos/27567370/pexels-photo-27567370.jpeg?auto=compress&cs=tinysrgb&w=100" alt="Британська кішка Мурка" width="100" height="100" loading="lazy">
+          <span class="rev-who-name">Марія та Мурка<small>Власниця британської кішки</small></span>
+        </div>
+      </div>
+      <div class="rev-card" style="--accent:var(--lilac);">
+        <div class="rev-stars">★★★★★</div>
+        <div class="rev-text">«Іграшки витримують навіть найактивніші ігри. Жодного разу не порвались».</div>
+        <div class="rev-who">
+          <img src="https://images.pexels.com/photos/1490908/pexels-photo-1490908.jpeg?auto=compress&cs=tinysrgb&w=100" alt="Тарас, власник джек-рассел-тер'єра" width="100" height="100" loading="lazy">
+          <img class="pet-thumb" src="https://images.pexels.com/photos/58997/pexels-photo-58997.jpeg?auto=compress&cs=tinysrgb&w=100" alt="Джек-рассел-тер'єр Бублик" width="100" height="100" loading="lazy">
+          <span class="rev-who-name">Тарас та Бублик<small>Власники джек-рассел-тер'єра</small></span>
+        </div>
+      </div>
+      <!-- дублікат для безшовної безкінечної прокрутки -->
+      <div class="rev-card" style="--accent:var(--yellow);" aria-hidden="true">
+        <div class="rev-stars">★★★★★</div>
+        <div class="rev-text">«Годівниця виглядає як дизайнерська річ, а не як пластик із зоомагазину».</div>
+        <div class="rev-who">
+          <img src="https://images.pexels.com/photos/15485740/pexels-photo-15485740.jpeg?auto=compress&cs=tinysrgb&w=100" alt="" width="100" height="100" loading="lazy">
+          <img class="pet-thumb" src="https://images.pexels.com/photos/32476517/pexels-photo-32476517.jpeg?auto=compress&cs=tinysrgb&w=100" alt="" width="100" height="100" loading="lazy">
+          <span class="rev-who-name">Олена та Йорк<small>Власники йоркширського тер'єра</small></span>
+        </div>
+      </div>
+      <div class="rev-card" style="--accent:var(--pink);" aria-hidden="true">
+        <div class="rev-stars">★★★★★</div>
+        <div class="rev-text">«GPS-трекер рятував нас двічі за місяць. Застосунок дуже простий».</div>
+        <div class="rev-who">
+          <img src="https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=100" alt="" width="100" height="100" loading="lazy">
+          <img class="pet-thumb" src="https://images.pexels.com/photos/11908217/pexels-photo-11908217.jpeg?auto=compress&cs=tinysrgb&w=100" alt="" width="100" height="100" loading="lazy">
+          <span class="rev-who-name">Ігор та Рекс<small>Власники німецької вівчарки</small></span>
+        </div>
+      </div>
+      <div class="rev-card" style="--accent:#9FE3D8;" aria-hidden="true">
+        <div class="rev-stars">★★★★☆</div>
+        <div class="rev-text">«Лежанка стала окрасою вітальні. Кіт від неї в захваті!»</div>
+        <div class="rev-who">
+          <img src="https://images.pexels.com/photos/32222185/pexels-photo-32222185.jpeg?auto=compress&cs=tinysrgb&w=100" alt="" width="100" height="100" loading="lazy">
+          <img class="pet-thumb" src="https://images.pexels.com/photos/27567370/pexels-photo-27567370.jpeg?auto=compress&cs=tinysrgb&w=100" alt="" width="100" height="100" loading="lazy">
+          <span class="rev-who-name">Марія та Мурка<small>Власниця британської кішки</small></span>
+        </div>
+      </div>
+      <div class="rev-card" style="--accent:var(--lilac);" aria-hidden="true">
+        <div class="rev-stars">★★★★★</div>
+        <div class="rev-text">«Іграшки витримують навіть найактивніші ігри. Жодного разу не порвались».</div>
+        <div class="rev-who">
+          <img src="https://images.pexels.com/photos/1490908/pexels-photo-1490908.jpeg?auto=compress&cs=tinysrgb&w=100" alt="" width="100" height="100" loading="lazy">
+          <img class="pet-thumb" src="https://images.pexels.com/photos/58997/pexels-photo-58997.jpeg?auto=compress&cs=tinysrgb&w=100" alt="" width="100" height="100" loading="lazy">
+          <span class="rev-who-name">Тарас та Бублик<small>Власники джек-рассел-тер'єра</small></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="faq pat-dots">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">FAQ</span>
+      <h2>Питання й відповіді</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item reveal-left" style="--d:0s">Доставка та терміни <div class="plus">+</div></div>
+      <div class="faq-item reveal-left" style="--d:.06s">Повернення й обмін <div class="plus">+</div></div>
+      <div class="faq-item reveal-left" style="--d:.12s">Гарантія на електроніку <div class="plus">+</div></div>
+      <div class="faq-item reveal-left" style="--d:.18s">Сумісність із застосунком <div class="plus">+</div></div>
+      <div class="faq-item reveal-left" style="--d:.24s">Розміри для різних тварин <div class="plus">+</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta pat-paws-light">
+  <div class="dissolve-paws">
+    <span class="paw-ico" style="top:12%; left:18%; --pr:-10deg; animation-delay:.02s"><svg viewBox="0 0 40 40"><g fill="#fff"><ellipse cx="20" cy="26" rx="10" ry="8"/><circle cx="8" cy="14" r="4.2"/><circle cx="18" cy="8" r="4.6"/><circle cx="28" cy="10" r="4.2"/><circle cx="34" cy="19" r="3.8"/></g></svg></span>
+    <span class="paw-ico" style="top:22%; left:62%; --pr:15deg; animation-delay:.16s"><svg viewBox="0 0 40 40"><g fill="#fff"><ellipse cx="20" cy="26" rx="10" ry="8"/><circle cx="8" cy="14" r="4.2"/><circle cx="18" cy="8" r="4.6"/><circle cx="28" cy="10" r="4.2"/><circle cx="34" cy="19" r="3.8"/></g></svg></span>
+    <span class="paw-ico" style="top:8%; left:82%; --pr:-25deg; animation-delay:.3s"><svg viewBox="0 0 40 40"><g fill="#fff"><ellipse cx="20" cy="26" rx="10" ry="8"/><circle cx="8" cy="14" r="4.2"/><circle cx="18" cy="8" r="4.6"/><circle cx="28" cy="10" r="4.2"/><circle cx="34" cy="19" r="3.8"/></g></svg></span>
+    <span class="paw-ico" style="top:38%; left:6%; --pr:20deg; animation-delay:.1s"><svg viewBox="0 0 40 40"><g fill="#fff"><ellipse cx="20" cy="26" rx="10" ry="8"/><circle cx="8" cy="14" r="4.2"/><circle cx="18" cy="8" r="4.6"/><circle cx="28" cy="10" r="4.2"/><circle cx="34" cy="19" r="3.8"/></g></svg></span>
+    <span class="paw-ico" style="top:70%; left:15%; --pr:-15deg; animation-delay:.22s"><svg viewBox="0 0 40 40"><g fill="#fff"><ellipse cx="20" cy="26" rx="10" ry="8"/><circle cx="8" cy="14" r="4.2"/><circle cx="18" cy="8" r="4.6"/><circle cx="28" cy="10" r="4.2"/><circle cx="34" cy="19" r="3.8"/></g></svg></span>
+    <span class="paw-ico" style="top:20%; left:90%; --pr:30deg; animation-delay:.04s"><svg viewBox="0 0 40 40"><g fill="#fff"><ellipse cx="20" cy="26" rx="10" ry="8"/><circle cx="8" cy="14" r="4.2"/><circle cx="18" cy="8" r="4.6"/><circle cx="28" cy="10" r="4.2"/><circle cx="34" cy="19" r="3.8"/></g></svg></span>
+    <span class="paw-ico" style="top:65%; left:88%; --pr:10deg; animation-delay:.28s"><svg viewBox="0 0 40 40"><g fill="#fff"><ellipse cx="20" cy="26" rx="10" ry="8"/><circle cx="8" cy="14" r="4.2"/><circle cx="18" cy="8" r="4.6"/><circle cx="28" cy="10" r="4.2"/><circle cx="34" cy="19" r="3.8"/></g></svg></span>
+    <span class="paw-ico" style="top:78%; left:55%; --pr:-20deg; animation-delay:.14s"><svg viewBox="0 0 40 40"><g fill="#fff"><ellipse cx="20" cy="26" rx="10" ry="8"/><circle cx="8" cy="14" r="4.2"/><circle cx="18" cy="8" r="4.6"/><circle cx="28" cy="10" r="4.2"/><circle cx="34" cy="19" r="3.8"/></g></svg></span>
+    <span class="paw-ico" style="top:55%; left:40%; --pr:5deg; animation-delay:.34s"><svg viewBox="0 0 40 40"><g fill="#fff"><ellipse cx="20" cy="26" rx="10" ry="8"/><circle cx="8" cy="14" r="4.2"/><circle cx="18" cy="8" r="4.6"/><circle cx="28" cy="10" r="4.2"/><circle cx="34" cy="19" r="3.8"/></g></svg></span>
+    <span class="paw-ico" style="top:82%; left:75%; --pr:-30deg; animation-delay:.2s"><svg viewBox="0 0 40 40"><g fill="#fff"><ellipse cx="20" cy="26" rx="10" ry="8"/><circle cx="8" cy="14" r="4.2"/><circle cx="18" cy="8" r="4.6"/><circle cx="28" cy="10" r="4.2"/><circle cx="34" cy="19" r="3.8"/></g></svg></span>
+  </div>
+  <div class="wrap reveal">
+    <h2>Готові побалувати улюбленця?</h2>
+    <p>Приєднуйтесь до 500+ власників, які вже обрали стиль і турботу PAWLY.</p>
+    <a class="btn btn-solid" href="#gifts">Обрати подарунок <span class="btn-paw"><svg viewBox="0 0 40 40" fill="currentColor"><ellipse cx="20" cy="26" rx="10" ry="8"/><circle cx="8" cy="14" r="4.2"/><circle cx="18" cy="8" r="4.6"/><circle cx="28" cy="10" r="4.2"/><circle cx="34" cy="19" r="3.8"/></svg></span></a>
+  </div>
+</section>
+
+<footer class="pat-paws-faint">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="reveal" style="--d:0s">
+        <div class="logo" style="color:var(--cream);"><span class="dot"></span>PAWLY</div>
+        <p style="margin-top:14px; font-size:13px; color:#B9B6AF; max-width:220px; font-weight:700;">З любов'ю до дизайну і турботою про кожну лапку.</p>
+      </div>
+      <div class="reveal" style="--d:.06s">
+        <h4>Каталог</h4>
+        <a href="#categories">Годівниці й фонтанчики</a>
+        <a href="#categories">GPS-трекери</a>
+        <a href="#categories">Іграшки</a>
+        <a href="#categories">Лежанки й переноски</a>
+        <a href="#categories">Догляд і грумінг</a>
+        <a href="#gifts">Подарунки</a>
+      </div>
+      <div class="reveal" style="--d:.12s">
+        <h4>Компанія</h4>
+        <a href="#story">Про нас</a>
+        <a href="#faq">FAQ</a>
+        <a href="#faq">Доставка</a>
+        <a href="#faq">Повернення</a>
+      </div>
+      <div class="reveal" style="--d:.18s">
+        <h4>Контакти</h4>
+        <a href="mailto:hello@pawly.pet" style="color:#5AC8FA;">hello@pawly.pet</a>
+        <a href="tel:+380671234567">+380 67 123 45 67</a>
+        <p class="foot-address">📍 вул. Хрещатик, 22, Київ</p>
+        <div class="social-row">
+          <a href="https://instagram.com/pawly.pet" class="social-ico" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="https://www.tiktok.com/@pawly.pet" class="social-ico" aria-label="TikTok" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.5 3c.3 1.9 1.5 3.3 3.5 3.5v2.7c-1.3 0-2.5-.4-3.5-1.1v6.4c0 3-2.4 5.5-5.5 5.5S5.5 17.5 5.5 14.5 8 9 11 9c.3 0 .6 0 .9.1v2.8c-.3-.1-.6-.2-.9-.2-1.6 0-2.9 1.3-2.9 2.9s1.3 2.9 2.9 2.9 2.9-1.3 2.9-2.9V3h2.6z"/></svg>
+          </a>
+          <a href="https://www.facebook.com/pawly.pet" class="social-ico" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14.5 8.5h2V5.7c-.3 0-1.5-.1-2.8-.1-2.8 0-4.7 1.7-4.7 4.9v2.5H6v3.2h3v8.1h3.3v-8.1h3.1l.5-3.2h-3.6v-2.1c0-1 .3-1.9 1.9-1.9z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© PAWLY, 2026</span>
+      <span>Політика конфіденційності · Умови користування</span>
+    </div>
+    <div class="foot-wordmark reveal-scale">pawly</div>
+    <div class="credit-note">Фото: Unsplash, Pexels — перед публічним використанням перевірте умови ліцензії.</div>
+  </div>
+</footer>
+
+<!-- ===========================================================
+  Мобільне меню: гамбургер відкриває/закриває список посилань.
+=========================================================== -->
+<script>
+  (function(){
+    var toggle = document.getElementById('navToggle');
+    var links = document.getElementById('navLinks');
+    if (!toggle || !links) return;
+
+    function closeMenu(){
+      links.classList.remove('is-open');
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.textContent = '☰';
+    }
+    function openMenu(){
+      links.classList.add('is-open');
+      toggle.setAttribute('aria-expanded', 'true');
+      toggle.textContent = '✕';
+    }
+
+    toggle.addEventListener('click', function(){
+      var isOpen = links.classList.contains('is-open');
+      if (isOpen) { closeMenu(); } else { openMenu(); }
+    });
+
+    // закриваємо меню після переходу за посиланням
+    links.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', closeMenu);
+    });
+
+    // закриваємо меню, коли повертаємось на широкий екран
+    window.addEventListener('resize', function(){
+      if (window.innerWidth > 900) closeMenu();
+    });
+  })();
+</script>
+
+<script>
+  // .cat-card усередині блоку «Каталог» НЕ спостерігаються окремо — вони
+  // мають почати падати лише після того, як заголовок (.reveal-drop)
+  // повністю приземлиться, а не одразу чи пізніше при скролі до картки.
+  var HEAD_DROP_MS = 700; // має збігатися з тривалістю transition у .reveal-drop
+  var revealEls = document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .reveal-scale, .reveal-pop:not(.cat-card), .reveal-drop');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          if (entry.target.classList.contains('reveal-drop')) {
+            var wrap = entry.target.closest('.wrap') || entry.target.parentElement;
+            var cards = wrap.querySelectorAll('.cat-card.reveal-pop');
+            setTimeout(function(){
+              cards.forEach(function(card){ card.classList.add('is-visible'); });
+            }, HEAD_DROP_MS);
+          }
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -60px 0px' });
+    revealEls.forEach(function(el){ io.observe(el); });
+  } else {
+    document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .reveal-scale, .reveal-pop, .reveal-drop').forEach(function(el){ el.classList.add('is-visible'); });
+  }
+</script>
+
+<!-- ===========================================================
+  ПЕРЕХІД Hero → Каталог
+  Легкий scroll-driven ефект (без захоплення колеса миші й без
+  відео-скрабінгу): поки hero виходить з екрана згори, він плавно
+  тьмяніє, трохи зменшується і піднімається — рівно в цей час знизу
+  вже видно розділ "Каталог", тож переход читається як єдиний рух.
+=========================================================== -->
+<script>
+  (function(){
+    var hero = document.getElementById('hero-section');
+    if (!hero) return;
+
+    var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduceMotion) return;
+
+    var ticking = false;
+
+    function apply(){
+      var rect = hero.getBoundingClientRect();
+      var vh = window.innerHeight || document.documentElement.clientHeight;
+      // progress: 0 поки hero повністю у вʼюпорті, 1 коли він майже виїхав нагору
+      var raw = -rect.top / (vh * 0.9);
+      var p = Math.max(0, Math.min(1, raw));
+
+      var scale     = 1 - p * 0.06;      // 1 → 0.94
+      var translateY = -p * 50;          // 0 → -50px, легке "підняття"
+      var opacity   = 1 - p * 0.85;      // 1 → 0.15
+
+      hero.style.transform = 'translateY(' + translateY.toFixed(1) + 'px) scale(' + scale.toFixed(3) + ')';
+      hero.style.opacity   = opacity.toFixed(3);
+      ticking = false;
+    }
+
+    function onScroll(){
+      if (!ticking) {
+        requestAnimationFrame(apply);
+        ticking = true;
+      }
+    }
+
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll);
+    apply();
+  })();
+</script>
+
+<!-- ===========================================================
+  Hero-заголовок: ефект друкарської машинки — великий текст
+  з'являється по одній букві, наче хтось його пише.
+=========================================================== -->
+<script>
+  (function(){
+    var el = document.getElementById('heroHeadline');
+    var line1El = document.getElementById('hlLine1');
+    var line2El = document.getElementById('hlLine2');
+    if (!el || !line1El || !line2El) return;
+
+    var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var text1 = el.getAttribute('data-line1') || '';
+    var text2 = el.getAttribute('data-line2') || '';
+
+    if (reduceMotion) {
+      line1El.textContent = text1;
+      line2El.textContent = text2;
+      return;
+    }
+
+    // у розмітці рядки вже містять повний текст (щоб h1 був не порожній для
+    // пошукових ботів і користувачів без JS) — перед анімацією друкарської
+    // машинки очищаємо їх і друкуємо посимвольно, як і раніше.
+    line1El.textContent = '';
+    line2El.textContent = '';
+
+    var cursor = document.createElement('span');
+    cursor.className = 'hl-cursor';
+    cursor.textContent = '|';
+
+    var speed = 45;
+    var i = 0;
+
+    function typeLine1(){
+      line1El.textContent = text1.slice(0, i);
+      line1El.appendChild(cursor);
+      if (i < text1.length) {
+        i++;
+        setTimeout(typeLine1, speed);
+      } else {
+        i = 0;
+        setTimeout(typeLine2, 200);
+      }
+    }
+
+    function typeLine2(){
+      line2El.textContent = text2.slice(0, i);
+      line2El.appendChild(cursor);
+      if (i < text2.length) {
+        i++;
+        setTimeout(typeLine2, speed);
+      } else {
+        setTimeout(loopWord, 500);
+      }
+    }
+
+    // після "з характером" зациклено дописуємо й стираємо "...гав" / "...мяу" — неквапом
+    var words = ['...гав', '...мяу'];
+    var wordIndex = 0;
+    var wordSpeed = 110;
+
+    function loopWord(){
+      typeWord(words[wordIndex % words.length], 0);
+    }
+
+    function typeWord(word, idx){
+      line2El.textContent = text2 + word.slice(0, idx);
+      line2El.appendChild(cursor);
+      if (idx < word.length) {
+        setTimeout(function(){ typeWord(word, idx + 1); }, wordSpeed);
+      } else {
+        setTimeout(function(){ eraseWord(word, word.length); }, 1500);
+      }
+    }
+
+    function eraseWord(word, idx){
+      line2El.textContent = text2 + word.slice(0, idx);
+      line2El.appendChild(cursor);
+      if (idx > 0) {
+        setTimeout(function(){ eraseWord(word, idx - 1); }, wordSpeed * 0.75);
+      } else {
+        wordIndex++;
+        setTimeout(loopWord, 700);
+      }
+    }
+
+    // старт синхронізовано з моментом, коли помаранчева панель майже
+    // повністю "прилетіла" згори (heroPanelIn завершується близько .95s)
+    setTimeout(typeLine1, 950);
+  })();
+</script>
+
+</body>
+</html>
